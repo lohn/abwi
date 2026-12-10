@@ -1,7 +1,7 @@
 [tools]
 actionlint = "1.7.12"
 dprint = "0.54.0"
-go = "1.26.5"
+go = "1.26.11"
 golangci-lint = "2.12.2"
 goreleaser = "2.16.0"
 node = "24.17.0"
