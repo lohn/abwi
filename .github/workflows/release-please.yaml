@@ -77,6 +77,11 @@ jobs:
             gh api "repos/$GH_REPO/git/refs" -f "ref=refs/tags/$tag" -f "sha=$GITHUB_SHA"
             echo "created $tag"
           fi
+          # Ensure the label exists before adding it: on the first release it
+          # has never been created, so `gh pr edit --add-label` would fail with
+          # "'autorelease: tagged' not found". `gh label create` is idempotent
+          # with --force.
+          gh label create "autorelease: tagged" --color ededed --force >/dev/null
           gh pr edit "$pr" --remove-label "autorelease: pending" --add-label "autorelease: tagged"
 
       # https://github.com/marketplace/actions/release-please-action
