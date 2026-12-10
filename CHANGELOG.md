@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/lohn/abwi/compare/v0.1.0...v0.1.1) (2026-12-10)
+
+### Bug Fixes
+
+- **deps:** update go to 1.26.11 [security] ([#16](https://github.com/lohn/abwi/issues/16)) ([d57f69c](https://github.com/lohn/abwi/commit/d57f69c76f84bfaa77f402c1a2df7e0e8972090f))
+- **deps:** update golang.org/x/net to v0.60.0 [security] ([#17](https://github.com/lohn/abwi/issues/17)) ([d3ab9f4](https://github.com/lohn/abwi/commit/d3ab9f4d19f86a5b2b97c740d10e96b6b57094a2))
+
 ## 0.1.0 (2026-07-12)
 
 ### Features
