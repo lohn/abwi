@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.2](https://github.com/lohn/abwi/compare/v0.1.1...v0.1.2) (2026-12-12)
+
+### Bug Fixes
+
+- **deps:** update go to 1.27.5 [security] ([#32](https://github.com/lohn/abwi/issues/32)) ([c6fc677](https://github.com/lohn/abwi/commit/c6fc677e50e94d4764c972438ff84a5bce28cbe4))
+
 ## [0.1.1](https://github.com/lohn/abwi/compare/v0.1.0...v0.1.1) (2026-12-11)
 
 ### Bug Fixes
