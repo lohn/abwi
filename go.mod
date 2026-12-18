@@ -2,7 +2,7 @@ module github.com/lohn/abwi
 
 go 1.26.11
 
-require github.com/urfave/cli/v3 v3.15.1
+require github.com/urfave/cli/v3 v3.15.2
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
