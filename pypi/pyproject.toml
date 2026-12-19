@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "abwi"
-version = "0.1.1"
+version = "0.1.2"
 description = "Read and write Azure Boards work items with first-class Markdown support"
 readme = "README.md"
 requires-python = ">=3"
