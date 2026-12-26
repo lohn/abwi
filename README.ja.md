@@ -1,6 +1,6 @@
 # abwi
 
-[![CI](https://github.com/lohn/abwi/actions/workflows/ci.yaml/badge.svg)](https://github.com/lohn/abwi/actions/workflows/ci.yaml)
+[![Check](https://github.com/lohn/abwi/actions/workflows/check.yaml/badge.svg)](https://github.com/lohn/abwi/actions/workflows/check.yaml)
 [![Go Report Card](https://goreportcard.com/badge/github.com/lohn/abwi)](https://goreportcard.com/report/github.com/lohn/abwi)
 [![npm](https://img.shields.io/npm/v/@abwi/cli.svg)](https://www.npmjs.com/package/@abwi/cli)
 [![PyPI](https://img.shields.io/pypi/v/abwi.svg)](https://pypi.org/project/abwi/)

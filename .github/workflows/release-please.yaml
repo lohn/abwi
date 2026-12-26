@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   release-please:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     permissions:
       contents: write
@@ -37,9 +37,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: true # zizmor: ignore[artipacked] the formatting step pushes
 
       - name: Initialize tools
-        uses: ./.github/actions/init-tools
+        uses: $/.github/actions/init-tools
         with:
           cache-key: release-please
 
