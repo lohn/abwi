@@ -94,14 +94,14 @@ PAT는 오직 환경 변수에서만 읽으며 설정 파일에는 쓸 수 없�
 
 ```toml
 # .abwi.toml — 저장소 루트에 커밋
-org = "https://dev.azure.com/myorg"
-project = "MyProject"
-default-type = "Product Backlog Item"
+org = 'https://dev.azure.com/myorg'
+project = 'MyProject'
+default-type = 'Product Backlog Item'
 
 # -f용 축약 이름. 전체 필드 참조 이름으로 확장됨
 [aliases]
-ac = "Microsoft.VSTS.Common.AcceptanceCriteria"
-repro = "Microsoft.VSTS.TCM.ReproSteps"
+ac = 'Microsoft.VSTS.Common.AcceptanceCriteria'
+repro = 'Microsoft.VSTS.TCM.ReproSteps'
 ```
 
 설정 가능한 키:

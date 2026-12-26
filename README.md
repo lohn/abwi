@@ -98,14 +98,14 @@ Precedence, highest first: **flags > environment (`ABWI_ORG`,
 
 ```toml
 # .abwi.toml — committed at the repository root
-org = "https://dev.azure.com/myorg"
-project = "MyProject"
-default-type = "Product Backlog Item"
+org = 'https://dev.azure.com/myorg'
+project = 'MyProject'
+default-type = 'Product Backlog Item'
 
 # Shorthand names for -f, expanded to full field reference names
 [aliases]
-ac = "Microsoft.VSTS.Common.AcceptanceCriteria"
-repro = "Microsoft.VSTS.TCM.ReproSteps"
+ac = 'Microsoft.VSTS.Common.AcceptanceCriteria'
+repro = 'Microsoft.VSTS.TCM.ReproSteps'
 ```
 
 Available keys:
