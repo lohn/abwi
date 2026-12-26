@@ -97,14 +97,14 @@ PAT を読み取るのは環境変数からだけで、設定ファイルには�
 
 ```toml
 # .abwi.toml — リポジトリルートにコミットする
-org = "https://dev.azure.com/myorg"
-project = "MyProject"
-default-type = "Product Backlog Item"
+org = 'https://dev.azure.com/myorg'
+project = 'MyProject'
+default-type = 'Product Backlog Item'
 
 # -f 用の短縮名。完全なフィールド参照名に展開される
 [aliases]
-ac = "Microsoft.VSTS.Common.AcceptanceCriteria"
-repro = "Microsoft.VSTS.TCM.ReproSteps"
+ac = 'Microsoft.VSTS.Common.AcceptanceCriteria'
+repro = 'Microsoft.VSTS.TCM.ReproSteps'
 ```
 
 設定可能なキー:
