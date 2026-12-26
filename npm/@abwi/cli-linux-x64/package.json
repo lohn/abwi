@@ -1,6 +1,6 @@
 {
   "name": "@abwi/cli-linux-x64",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "abwi binary for Linux AMD64",
   "repository": {
     "type": "git",
