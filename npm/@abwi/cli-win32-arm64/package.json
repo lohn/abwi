@@ -1,6 +1,6 @@
 {
   "name": "@abwi/cli-win32-arm64",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "abwi binary for Windows ARM64",
   "repository": {
     "type": "git",
