@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.4](https://github.com/lohn/abwi/compare/v0.1.3...v0.1.4) (2026-12-31)
+
+### Bug Fixes
+
+- **deps:** update module github.com/urfave/cli/v3 to v3.17.1 ([#93](https://github.com/lohn/abwi/issues/93)) ([b16f1db](https://github.com/lohn/abwi/commit/b16f1db4c91ada21d2bdfc15516617debc114898))
+
 ## [0.1.3](https://github.com/lohn/abwi/compare/v0.1.2...v0.1.3) (2026-12-28)
 
 ### Bug Fixes

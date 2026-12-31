@@ -1,6 +1,6 @@
 {
   "name": "@abwi/cli",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Read and write Azure Boards work items with first-class Markdown support",
   "keywords": [
     "azure",
@@ -24,12 +24,12 @@
     "bin/abwi"
   ],
   "optionalDependencies": {
-    "@abwi/cli-darwin-arm64": "0.1.3",
-    "@abwi/cli-darwin-x64": "0.1.3",
-    "@abwi/cli-linux-arm64": "0.1.3",
-    "@abwi/cli-linux-x64": "0.1.3",
-    "@abwi/cli-win32-arm64": "0.1.3",
-    "@abwi/cli-win32-x64": "0.1.3"
+    "@abwi/cli-darwin-arm64": "0.1.4",
+    "@abwi/cli-darwin-x64": "0.1.4",
+    "@abwi/cli-linux-arm64": "0.1.4",
+    "@abwi/cli-linux-x64": "0.1.4",
+    "@abwi/cli-win32-arm64": "0.1.4",
+    "@abwi/cli-win32-x64": "0.1.4"
   },
   "publishConfig": {
     "provenance": true
